@@ -1,0 +1,6 @@
+{
+  "name": "GOAT SURFERS",
+  "description": "A chaotic, hilarious 3D endless runner mobile game starring a mischievous goat and unlockable superstars dodging rickshaws, trains, and an angry police officer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
